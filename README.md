@@ -31,8 +31,7 @@ I build reliable, data-driven software. For 3+ years I have designed and shipped
 
 | Project | What it is | Stack |
 |---|---|---|
-| [CrowdCoin](https://github.com/Nipun4338/CrowdCoin) | Ethereum crowdfunding; spending needs majority approval from contributors | Solidity · Next.js · web3.js |
-| [Cricket Results Analysis](https://github.com/Nipun4338/Bangladesh-Cricket-Match-Result-Analysis-before-and-after-Covid-19-Period-and-Win-Prediction) | Bangladesh cricket before/after Covid-19 and win prediction with five classifiers | Python · scikit-learn |
+| [Travel Sim](https://github.com/Nipun4338/travel-sim) | Browser-based 3D bus, metro and flight simulator of real Dhaka and Bandarban · [live](https://travel-sim.pages.dev) | TypeScript · Three.js · Cloudflare Workers |
 | [Joma Khoroch](https://github.com/Nipun4338/joma-khoroch) | Finance tracker with budget-velocity guidance and spending forecasts · [live](https://joma-khoroch.vercel.app/) | Next.js · PostgreSQL |
 | [Beyond Earth](https://github.com/Nipun4338/beyond-earth) | Real-time space dashboard on NASA and launch APIs · [live](https://beyondearth.netlify.app/) | React |
 | [DiaryMe](https://github.com/Nipun4338/diary) | Digital diary with a private vault and public stories · [live](https://diary-np.vercel.app/) | PHP · MySQL |
