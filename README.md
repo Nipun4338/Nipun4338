@@ -12,7 +12,7 @@
   <a href="mailto:nipun4338@gmail.com">Email</a>
 </p>
 
-I build reliable, data-driven software. For 3+ years I have designed and shipped full-stack enterprise systems (project management, payment approval and workspace reservation) with **TypeScript, NestJS, React and PostgreSQL**. My research covers **Bengali NLP** and **blockchain-based systems**, and I am looking toward graduate study.
+I build reliable, data-driven software. For 3+ years I have designed and shipped full-stack enterprise systems (project management, payment approval and workspace reservation) with **TypeScript, NestJS, React and PostgreSQL**. My research interests are **NLP with limited data** and **AI for software engineering**, and I am looking toward graduate study.
 
 ### 🔭 Now building
 
